@@ -1,0 +1,9 @@
+node_modules/
+.next/
+out/
+.vercel
+*.log
+
+# env files — real values stay local / on Vercel; only .env.example is committed
+.env*
+!.env.example

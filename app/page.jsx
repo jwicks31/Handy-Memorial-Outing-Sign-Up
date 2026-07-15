@@ -1,0 +1,93 @@
+import Image from "next/image";
+import SignupForm from "../components/SignupForm";
+import { EVENT } from "../lib/config";
+
+export default function Home() {
+  return (
+    <main>
+      <div className="topbar" />
+
+      <section className="hero">
+        <Image
+          src="/logo.png"
+          alt={`${EVENT.title} ${EVENT.year} logo`}
+          width={250}
+          height={250}
+          className="logo"
+          priority
+        />
+        <div className="memory">In loving memory of Alan &ldquo;Big Al&rdquo; Handy</div>
+        <h1>{EVENT.date}</h1>
+        <div className="course">
+          <a href={EVENT.courseMapUrl} target="_blank" rel="noopener noreferrer">
+            {EVENT.course}
+          </a>
+          <span className="course-town">{EVENT.courseAddress}</span>
+        </div>
+
+        <div className="rule">
+          <div className="line" />
+          <div className="ball" />
+          <div className="line" />
+        </div>
+
+        <div className="details">
+          <div className="detail">
+            <div className="label">Format</div>
+            <div className="value">{EVENT.format}</div>
+          </div>
+          <div className="detail">
+            <div className="label">Entry</div>
+            <div className="value">$300</div>
+            <div className="sub">per team</div>
+          </div>
+          <div className="detail">
+            <div className="label">Tee Time</div>
+            <div className="value">{EVENT.flights[0]}</div>
+            <div className="sub">one morning flight</div>
+          </div>
+        </div>
+
+        <div>
+          <span className="raffle">50/50 RAFFLE</span>
+        </div>
+
+        <div>
+          <a className="cta" href="#signup">
+            Sign Your Team Up ↓
+          </a>
+        </div>
+      </section>
+
+      <section className="signup-section" id="signup">
+        <div className="signup-inner">
+          <h2>Team Signup</h2>
+          <p className="blurb">
+            Enter your team below &mdash; one {EVENT.flights[0]} flight, spots are limited,
+            first come, first served. Questions? Contact {EVENT.contactName} at{" "}
+            <a href={EVENT.contactPhoneHref} style={{ color: "var(--gold)", fontWeight: 700 }}>
+              {EVENT.contactPhone}
+            </a>
+            .
+          </p>
+          <SignupForm />
+        </div>
+      </section>
+
+      <section className="contact">
+        <h2>Questions or want to help?</h2>
+        <p>Golf outing contact &mdash; {EVENT.contactName}</p>
+        <a className="phone" href={EVENT.contactPhoneHref}>
+          {EVENT.contactPhone}
+        </a>
+      </section>
+
+      <footer>
+        <div className="mem">Get out of the way&hellip; let the big dog eat!</div>
+        <div className="sub">
+          {EVENT.title} &middot; {EVENT.date} &middot; {EVENT.course}
+        </div>
+      </footer>
+    </main>
+  );
+}
