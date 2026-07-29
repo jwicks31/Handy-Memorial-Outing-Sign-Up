@@ -1,5 +1,6 @@
 import Image from "next/image";
 import SignupForm from "../components/SignupForm";
+import MerchGallery from "../components/MerchGallery";
 import { EVENT } from "../lib/config";
 
 export default function Home() {
@@ -71,6 +72,26 @@ export default function Home() {
             .
           </p>
           <SignupForm />
+        </div>
+      </section>
+
+      <section className="merch" id="merch">
+        <div className="merch-inner">
+          <div className="merch-eyebrow">Shirts &middot; Hats &middot; Huggies</div>
+          <h2>Tournament Merch Will Be Available</h2>
+          <p className="merch-blurb">
+            Big Al gear in black and gold, featuring the 2026 memorial logo &mdash;
+            get out of the way&hellip; let the big dog eat!
+          </p>
+
+          <MerchGallery />
+
+          <div className="merch-flyer-note">
+            <div className="merch-flyer-title">
+              Keep a lookout for the shirt order form flyer!
+            </div>
+            <p>Sizes, pricing, and how to order will all be on the flyer &mdash; coming soon.</p>
+          </div>
         </div>
       </section>
 
