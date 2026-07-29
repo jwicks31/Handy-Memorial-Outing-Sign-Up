@@ -1,5 +1,6 @@
 import Image from "next/image";
 import SignupForm from "../components/SignupForm";
+import MerchGallery from "../components/MerchGallery";
 import { EVENT } from "../lib/config";
 
 export default function Home() {
@@ -83,59 +84,7 @@ export default function Home() {
             get out of the way&hellip; let the big dog eat!
           </p>
 
-          <div className="merch-grid">
-            <figure className="merch-card">
-              <Image
-                src="/merch/shirt-front.jpg"
-                alt="Black t-shirt with the gold Big Al 2026 Memorial logo on the chest"
-                width={1200}
-                height={900}
-              />
-              <figcaption>
-                <div className="merch-name">Memorial Tee</div>
-                <div className="merch-desc">
-                  Crest on the chest, full tournament design across the back
-                </div>
-              </figcaption>
-            </figure>
-            <figure className="merch-card">
-              <Image
-                src="/merch/hat-side.jpg"
-                alt="Black trucker hat with the gold Big Al Memorial Golf Tournament logo"
-                width={1200}
-                height={960}
-              />
-              <figcaption>
-                <div className="merch-name">Trucker Hat</div>
-                <div className="merch-desc">
-                  Structured front, mesh back, stitched tournament crest
-                </div>
-              </figcaption>
-            </figure>
-            <figure className="merch-card">
-              <Image
-                src="/merch/huggie.jpg"
-                alt="Black can huggie with the gold Big Al Memorial Golf Tournament logo"
-                width={1183}
-                height={1329}
-              />
-              <figcaption>
-                <div className="merch-name">Can Huggie</div>
-                <div className="merch-desc">
-                  Keeps the cold ones cold through all 18 &mdash; and the 19th hole
-                </div>
-              </figcaption>
-            </figure>
-          </div>
-
-          <figure className="merch-feature">
-            <Image
-              src="/merch/shirt-back.jpg"
-              alt="Front and back views of the Big Al Memorial Golf Tournament t-shirt"
-              width={1200}
-              height={960}
-            />
-          </figure>
+          <MerchGallery />
 
           <div className="merch-flyer-note">
             <div className="merch-flyer-title">
