@@ -172,53 +172,6 @@ body {
   box-shadow: 0 12px 26px rgba(28, 23, 19, 0.3);
 }
 
-/* ── Tournament shirts ── */
-.shirts {
-  background: var(--cream-deep);
-  text-align: center;
-  padding: 52px 24px 60px;
-}
-.shirts h2 {
-  font-family: var(--font-playfair), serif;
-  font-weight: 900;
-  font-size: clamp(1.6rem, 5vw, 2.1rem);
-}
-.shirts-blurb {
-  margin-top: 10px;
-  color: var(--ink-soft);
-  font-weight: 500;
-  font-size: 0.95rem;
-}
-.shirt-grid {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: 26px;
-  max-width: 760px;
-  margin: 30px auto 0;
-}
-.shirt-card {
-  width: min(340px, 100%);
-  background: var(--paper);
-  border-radius: 18px;
-  padding: 16px 16px 14px;
-  box-shadow: 0 10px 26px rgba(28, 23, 19, 0.14);
-}
-.shirt-card img {
-  width: 100%;
-  height: auto;
-  border-radius: 12px;
-  display: block;
-}
-.shirt-card figcaption {
-  margin-top: 12px;
-  font-size: 0.78rem;
-  font-weight: 700;
-  letter-spacing: 0.25em;
-  text-transform: uppercase;
-  color: var(--bronze);
-}
-
 /* ── Signup section ── */
 .signup-section {
   background: var(--ink);

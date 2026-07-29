@@ -1,6 +1,5 @@
 import Image from "next/image";
 import SignupForm from "../components/SignupForm";
-import ShirtGallery from "../components/ShirtGallery";
 import { EVENT } from "../lib/config";
 
 export default function Home() {
@@ -58,14 +57,6 @@ export default function Home() {
             Sign Your Team Up ↓
           </a>
         </div>
-      </section>
-
-      <section className="shirts" id="shirts">
-        <h2>Tournament Shirts</h2>
-        <p className="shirts-blurb">
-          This year&rsquo;s tournament shirt &mdash; every player gets one with their entry.
-        </p>
-        <ShirtGallery />
       </section>
 
       <section className="signup-section" id="signup">
