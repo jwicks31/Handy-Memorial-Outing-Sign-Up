@@ -360,6 +360,115 @@ button.submit:disabled { filter: grayscale(0.4) brightness(0.9); cursor: wait; t
 }
 .success a { color: var(--orange); font-weight: 700; }
 
+/* ── Merch section ── */
+.merch {
+  background: var(--cream-deep);
+  padding: 56px 24px 64px;
+  text-align: center;
+}
+.merch-inner {
+  max-width: 900px;
+  margin: 0 auto;
+}
+.merch-eyebrow {
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  color: var(--bronze);
+}
+.merch h2 {
+  font-family: var(--font-playfair), serif;
+  font-weight: 900;
+  font-size: clamp(1.7rem, 5vw, 2.3rem);
+  margin-top: 10px;
+  text-wrap: balance;
+}
+.merch-blurb {
+  max-width: 520px;
+  margin: 12px auto 0;
+  color: var(--ink-soft);
+  font-weight: 500;
+  line-height: 1.6;
+}
+
+.merch-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  margin-top: 34px;
+}
+@media (max-width: 720px) {
+  .merch-grid { grid-template-columns: 1fr; }
+}
+.merch-card {
+  background: var(--paper);
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 0 10px 26px rgba(28, 23, 19, 0.16);
+  text-align: left;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+.merch-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 14px 32px rgba(28, 23, 19, 0.22);
+}
+.merch-card img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 5 / 4;
+  object-fit: cover;
+}
+.merch-card figcaption {
+  padding: 14px 18px 18px;
+}
+.merch-name {
+  font-family: var(--font-playfair), serif;
+  font-weight: 900;
+  font-size: 1.15rem;
+}
+.merch-desc {
+  margin-top: 4px;
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: var(--ink-soft);
+  line-height: 1.5;
+}
+
+.merch-feature {
+  margin-top: 20px;
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 0 10px 26px rgba(28, 23, 19, 0.16);
+}
+.merch-feature img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.merch-flyer-note {
+  display: inline-block;
+  margin-top: 34px;
+  padding: 20px 34px;
+  border: 2px dashed var(--orange);
+  border-radius: 18px;
+  background: var(--paper);
+}
+.merch-flyer-title {
+  font-family: var(--font-playfair), serif;
+  font-weight: 900;
+  font-size: 1.2rem;
+  color: var(--orange);
+}
+.merch-flyer-note p {
+  margin-top: 6px;
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: var(--ink-soft);
+}
+
 /* ── Contact / footer ── */
 .contact {
   text-align: center;
